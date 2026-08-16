@@ -1,0 +1,76 @@
+# ROS 2 build and install outputs
+/build/
+*/build/
+/install/
+*/install/
+/log/
+*/log/
+
+# Python cache and virtual environments
+__pycache__/
+*/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.venv*/
+venv*/
+.env
+.env.*
+
+# Local runtime artifacts
+/runs/
+*/runs/
+*.bag
+*.bag.active
+*.db3
+*.sqlite3
+*.mcap
+
+# Project datasets and generated data
+/datasets/
+*/datasets/
+/rock_shape_completion/evaluation/
+*/rock_shape_completion/evaluation/
+/rock_shape_completion/data/final_evaluation/
+*/rock_shape_completion/data/final_evaluation/
+/rock_shape_completion/data/meshes/
+*/rock_shape_completion/data/meshes/
+/rock_shape_completion/data/
+*/rock_shape_completion/data/
+/rock_shape_completion/data/generated/
+*/rock_shape_completion/data/generated/
+/rock_shape_completion/data/*.npy
+/rock_shape_completion/data/*.npz
+/rock_shape_completion/data/*.ply
+/rock_shape_completion/data/*.obj
+
+# Thesis-only outputs and temporary files
+/rock_shape_completion/results/
+*/rock_shape_completion/results/
+/rock_shape_completion/figures/
+*/rock_shape_completion/figures/
+/rock_shape_completion/*.csv
+*/rock_shape_completion/*.csv
+/rock_shape_completion/**/*.csv
+/rock_shape_completion/**/*.png
+/rock_shape_completion/**/*.pdf
+/rock_shape_completion/**/*.svg
+/rock_shape_completion/tmp/
+*/rock_shape_completion/tmp/
+**/tmp/
+**/temp/
+
+# Notebook and editor noise
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Trained model checkpoints are intentionally excluded from normal Git tracking.
+# Selected final weights will be distributed separately as GitHub Release assets.
+/rock_detection_yolo/models/*.pt
+/rock_shape_completion/checkpoints/
+
+# Keep other non-source artifacts ignored as before.

@@ -1,0 +1,10 @@
+# Python dependencies for the YOLO segmentation stack.
+# ROS 2 runtime packages such as rclpy, cv_bridge, sensor_msgs, and rock_msgs
+# are expected to be installed from the Isaac ROS / ROS 2 Jazzy environment.
+
+numpy
+opencv-python
+ultralytics
+# torch was available in the local environment but the exact version was not
+# pinned in the project metadata, so it is listed without a version constraint.
+torch

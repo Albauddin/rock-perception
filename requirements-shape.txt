@@ -1,0 +1,11 @@
+# Python dependencies for the point-cloud shape completion stack.
+# ROS 2 runtime packages such as rclpy, sensor_msgs, std_msgs, and sensor_msgs_py
+# are expected to be installed from the Isaac ROS / ROS 2 Jazzy environment.
+
+numpy
+torch
+# open3d is required by dataset generation / evaluation tooling and was used in
+# the project scripts, but no exact pinned version was confirmed in the repo.
+open3d
+pandas
+matplotlib
