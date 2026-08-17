@@ -69,7 +69,25 @@ pip install -r requirements-shape.txt
 
 The ROS 2 runtime packages themselves are expected to be installed through the NVIDIA Isaac ROS development container and the ROS 2 Jazzy distribution.
 
+
+## Model weights
+
+Pretrained model weights are distributed separately through the GitHub Releases page and are not stored directly in the Git repository.
+
+For `v1.0`, download:
+
+`rock-perception-models-v1.0.zip`
+
+Then extract the archive into the root directory of the cloned repository:
+
+```bash
+unzip rock-perception-models-v1.0.zip
+```
+
 ## Running the pipeline
+
+```markdown
+Make sure the pretrained model package has been downloaded and extracted before launching the pipeline.
 
 From the workspace root, launch the rock perception stack:
 
@@ -90,26 +108,6 @@ Training and dataset-generation utilities are included in the repository for dev
 
 These scripts are part of the codebase, but the generated quantitative evaluation archive is intentionally not treated as the public repository content.
 
-## Model weights
-
-Pretrained model weights are not stored directly in the Git repository. Selected trained weights will be provided as GitHub Release assets, so the repository remains focused on the reusable ROS 2 framework and source code.
-
-The release assets consist of:
-
-- `general_rock_yolo11s_seg_best_4635imgs.pt`
-- PCN HPR20/1024
-- PCN HPR40/2048
-- PCN HPR80/2048
-
-Users should place downloaded YOLO weights in:
-
-- `rock_detection_yolo/models/`
-
-Users should place downloaded PCN weights in:
-
-- `rock_shape_completion/checkpoints/`
-
-This keeps the repository clean while allowing the final trained checkpoints to be distributed separately when needed.
 
 ## Data availability
 
