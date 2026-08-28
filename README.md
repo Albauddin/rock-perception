@@ -91,7 +91,7 @@ Make sure the pretrained model package has been downloaded and extracted before 
 
 From the workspace root, launch the rock perception stack:
 
-```bash
+
 ros2 launch rock_bringup rock_perception.launch.py
 ```
 
