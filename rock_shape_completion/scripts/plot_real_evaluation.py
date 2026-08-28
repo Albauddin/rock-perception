@@ -79,10 +79,10 @@ CONNECTOR_COLOR = "0.60"       # neutral gray
 # Figure parameters
 # ============================================================
 
-TITLE_SIZE = 15
-LABEL_SIZE = 12
-TICK_SIZE = 11
-LEGEND_SIZE = 10
+TITLE_SIZE = 18
+LABEL_SIZE = 18
+TICK_SIZE = 12
+LEGEND_SIZE = 14
 
 MARKER_SIZE = 80
 LINE_WIDTH = 2.0
